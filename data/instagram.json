@@ -1,6 +1,14 @@
 {
-  "updated": "2026-11-24T22:27:14Z",
+  "updated": "2026-11-30T17:24:45Z",
   "posts": [
+    {
+      "id": "18123228763751293",
+      "url": "https://www.instagram.com/p/DgXdxvXiEWL/",
+      "image": "img/instagram/18123228763751293.jpg",
+      "alt": "Estudar por muitas horas de uma vez nem sempre é o melhor caminho. 💛",
+      "video": false,
+      "date": "2026-11-30"
+    },
     {
       "id": "18140377262508352",
       "url": "https://www.instagram.com/p/DgIBAnaDRnc/",
@@ -24,14 +32,6 @@
       "alt": "Vídeo do Instagram: Seu filho deixa para estudar quando a prova já está chegando?",
       "video": true,
       "date": "2026-11-16"
-    },
-    {
-      "id": "18127439173675456",
-      "url": "https://www.instagram.com/p/Dfmi-T4CBMe/",
-      "image": "img/instagram/18127439173675456.jpg",
-      "alt": "Entender uma matéria é um processo. E cada etapa tem sua importância. 💛",
-      "video": false,
-      "date": "2026-11-11"
     }
   ]
 }
